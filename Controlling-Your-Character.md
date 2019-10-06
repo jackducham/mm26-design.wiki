@@ -8,3 +8,5 @@ Take Item
 Drop Item
 
 Move
+
+Travel
