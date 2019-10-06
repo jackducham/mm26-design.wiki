@@ -1,5 +1,5 @@
-# The Village
+# Village
 
-# The Wilds
+# Wilds
 
-# The Labyrinth
+# Labyrinth
