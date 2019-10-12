@@ -25,7 +25,7 @@ Equipment
 
 # Game Information
 
-Monsters
+[Monsters](Monsters)
 
 Shops
 
