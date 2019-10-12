@@ -7,5 +7,9 @@
 
 [Village](Village)
 
-# Game Mechanics
+# Game Information
 [Death](Death)
+
+Monsters
+
+Shops
