@@ -11,7 +11,7 @@ Changing Your AI
 
 The Plateau
 
-Labyrinth
+The Labyrinth
 
 # Game Mechanics
 
