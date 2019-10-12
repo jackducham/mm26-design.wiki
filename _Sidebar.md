@@ -1,7 +1,7 @@
 # Overview
 [Home](Home)
 
-[Controlling Your Character](Controlling-Your-Character)
+[Your Character](Your-Character)
 
 Changing Your AI
 
