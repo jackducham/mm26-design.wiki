@@ -13,8 +13,17 @@ The Plateau
 
 Labyrinth
 
-# Game Information
+# Game Mechanics
+
+Leveling Up
+
+Equipment
+
 [Death](Death)
+
+
+
+# Game Information
 
 Monsters
 
