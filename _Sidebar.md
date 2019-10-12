@@ -3,8 +3,6 @@
 
 [Your Character](Your-Character)
 
-Changing Your AI
-
 # Maps
 
 [Village](Village)
