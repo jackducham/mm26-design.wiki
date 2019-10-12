@@ -1,0 +1,1 @@
+![](https://github.com/jackducham/mm26-design/blob/master/village_map.png)
