@@ -17,9 +17,12 @@ Your character performs one action per turn. This section lists every action a c
 
 ## Attack
 ## Pick Up
+You can pick up one item from the ground at a time.
 ## Equip
+
 ## Buy
 ## Drop
 ## Sell
 ## Move
+## Travel
 ## Rest
