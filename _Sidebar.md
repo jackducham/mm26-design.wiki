@@ -3,6 +3,7 @@
 
 [Your Character](Your-Character)
 
+[Actions](Actions)
 # Maps
 
 [Village](Village)
