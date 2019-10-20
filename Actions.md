@@ -1,7 +1,7 @@
 Your character performs one action per turn. This section lists every action a character can take. Actions higher on the list happen before actions lower on the list, but all actions are executed on the same turn.
 
 ## Attack
-Attack a target location.
+Attack a target location within your equipped weapon's range.
 ## Pick Up
 Pick up an item off the ground at your location.
 ## Put on equipment
