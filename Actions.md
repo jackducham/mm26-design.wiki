@@ -1,5 +1,3 @@
-# Actions
-
 Your character performs one action per turn. This section lists every action a character can take. Actions higher on the list happen before actions lower on the list, but all actions are executed on the same turn.
 
 ## Attack
