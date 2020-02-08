@@ -1,0 +1,1 @@
+Your character uses items to get stronger! Go get some good ones!
