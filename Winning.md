@@ -1,0 +1,1 @@
+When the event ends, the top three characters who have accumulated the most experience points win the game.
