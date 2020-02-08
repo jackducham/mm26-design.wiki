@@ -14,7 +14,7 @@ The Labyrinth
 
 # Game Mechanics
 
-[Leveling Up](Leveling Up)
+[Leveling Up](Leveling-Up)
 
 Equipment
 
