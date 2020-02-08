@@ -28,3 +28,5 @@ Equipment
 [Monsters](Monsters)
 
 [Items](Items)
+
+[Map](Map)
