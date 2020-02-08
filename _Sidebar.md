@@ -20,6 +20,7 @@ Equipment
 
 [Death](Death)
 
+[Winning](Winning)
 
 
 # Game Information
