@@ -26,6 +26,4 @@ Equipment
 
 [Monsters](Monsters)
 
-Shops
-
-Items
+[Items](Items)
