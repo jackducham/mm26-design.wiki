@@ -16,7 +16,7 @@ The Labyrinth
 
 [Leveling Up](Leveling-Up)
 
-Equipment
+[Inventory](Inventory)
 
 [Death](Death)
 
