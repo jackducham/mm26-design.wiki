@@ -1,1 +1,1 @@
-When your character's hit points are reduced to zero, you die. Oh no! Fortunately for you, powers beyond our understanding will revive heroes like yourself in the safety of the Village shortly after your demise. When your character expires, all of your items and gold are dropped on the ground!
+When your character's hit points are reduced to zero, you die. Oh no! Fortunately for you, powers beyond our understanding will revive heroes like yourself in the safety of the Village shortly after your demise.
