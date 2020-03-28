@@ -6,10 +6,10 @@ Don a piece of equipment in your inventory. If you equip an item while the same 
 Remove an item from your character and place it in your inventory. If your inventory is full, the item will be dropped on the ground instead.
 ## Drop
 Drop an item from your inventory on the ground. Dropped items will disappear after 30 turns.
-## Attack
-Attack a target location within your equipped weapon's range.
 ## Pick Up
 Pick up an item off the ground at your location.
+## Attack
+Attack a target location within your equipped weapon's range.
 ## Move
 Move to a location. You can specify your path or let the game handle it for you.
 ## Travel
