@@ -18,4 +18,4 @@ Reduces the amount of damage you take from an attack. Each point of defense redu
 
 **SPD (Speed)**
 
-Speed determines how far you can move. Each point of SPD allows you to move one additional space with you take the **Move** action. You start with 3 SPD.
+Speed determines how far you can move. Each point of speed allows you to move one additional space with you take the **Move** action. You have 3 speed baseline.
