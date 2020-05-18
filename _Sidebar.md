@@ -7,6 +7,8 @@
 
 # Game Mechanics
 
+[Combat](Combat)
+
 [Leveling Up](Leveling-Up)
 
 [Inventory](Inventory)
