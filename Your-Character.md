@@ -15,3 +15,7 @@ Attack Damage = Weapon Damage * (0.25 + ATK / 100)
 **DEF (Defense)**
 
 Reduces the amount of damage you take from an attack. Each point of defense reduces damage taken by 1. This damage reduction is capped at 80%. 
+
+**SPD (Speed)**
+
+Speed determines how far you can move. Each point of SPD allows you to move one additional space with you take the **Move** action. You start with 3 SPD.
