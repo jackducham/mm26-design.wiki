@@ -1,4 +1,4 @@
-Hats are equipable items, and as such can have any of the stat bonuses equipable items normally drop with. They also drop with one of the powerful _Hat Effects_ described below.
+### Hats are equipable items, and as such can have any of the stat bonuses equipable items normally drop with. They also drop with one of the powerful _Hat Effects_ described below.
 
 ## Hat Effects
 Each hat effect provides a unique bonus that could drastically alter your strategy.
