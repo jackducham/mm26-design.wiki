@@ -5,6 +5,8 @@
 
 [Actions](Actions)
 
+[Items](Items)
+
 # Game Mechanics
 
 [Combat](Combat)
