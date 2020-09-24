@@ -4,31 +4,31 @@ Items can modify any of 5 Stats (Speed, Health, Experience Gain, Attack and Defe
 
 
 ## Weapons
-Weapons come in 4 varieties: Swords, Bows, Wands, and Staves
+Weapons, like wearable items, provide stat bonuses to your character while equipped. Weapons are also how you deal damage and can apply a variety of negative status effects called on-hits to your enemies. They come in 4 varieties: Swords, Bows, Wands, and Staves
+
+All weapons can drop with the following stat bonuses: Experience Gain (Percent and Flat), Attack (Percent and Flat)
 
 ### Swords
 Great for dealing damage, Swords typically provide higher damage than other weapon classes of the same level;
 However, swords can only drop with a single on-hit effect, and the pool of possible effects is relatively is small.
 
-Possible Effects: Slow (Percent and Flat), Armor Reduction (Percent and Flat)
+Possible Effects: Slow (Percent and Flat), Defense Reduction (Percent and Flat), Damage per Turn
 
 ### Bows
-Great for dealing damage, Swords typically provide higher damage than other weapon classes of the same level;
-However, swords can only drop with a single on-hit effect, and the pool of possible effects is relatively is small.
+Dropping as soon as level 5, Bows provide early ranged damage, but slightly worse on-hits.
+Bows are your best option for high ranged damage output.
 
-Possible Effects: Slow (Percent and Flat), Armor Reduction (Percent and Flat)
+Possible Effects: Slow (Percent and Flat), Defense Reduction (Flat), Damage per Turn
 
 ### Wands
-Great for dealing damage, Swords typically provide higher damage than other weapon classes of the same level;
-However, swords can only drop with a single on-hit effect, and the pool of possible effects is relatively is small.
+An excellent option for adventurers seeking a little extra utility; Wands provide even lower damage than bows, but they offer an expanded gamut of longer-lasting on-hits, and potentially even more range. Wands each have between 2 and 4 on-hit effects.
 
-Possible Effects: Slow (Percent and Flat), Armor Reduction (Percent and Flat)
+Possible Effects: Slow (Percent and Flat), Defense Reduction (Percent and Flat), Attack Reduction (Percent and Flat), Damage per Turn
 
 ### Staves
-Great for dealing damage, Swords typically provide higher damage than other weapon classes of the same level;
-However, swords can only drop with a single on-hit effect, and the pool of possible effects is relatively is small.
+The only weapon class with splash damage, staves are a great option when fighting multiple enemies at once. Staves have the lowest damage of any weapon class of a given level, but they offer the most utility in the form of splash damage, huge range, a large variety of potential on-hits, and up to 6 on-hits on any given stave.
 
-Possible Effects: Slow (Percent and Flat), Armor Reduction (Percent and Flat)
+Possible Effects: Slow (Percent and Flat), Armor Reduction (Percent and Flat), Attack Reduction (Percent and Flat), Experience-Gain Reduction (Percent), Damage per Turn.
 
 ## Wearables
 
