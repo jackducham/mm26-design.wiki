@@ -19,7 +19,7 @@
 
 [Winning](Winning)
 
-[Leveling Up](Leveling_Up)
+[Leveling Up](Leveling-Up)
 
 [Combat](Combat)
 
