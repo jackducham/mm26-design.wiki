@@ -10,4 +10,6 @@ To get started, download or fork either of the starter packs below.
 
 [Python](https://github.com/jackducham/mm26-python/)
 
+NOTE: In order to use persistant memory, you need to use our memory objects which are doccumented [here](Memory-Documentation)
+
 Please feel free to ask for help on the [Discord](https://discord.gg/q6kp4aG) if you need help.
