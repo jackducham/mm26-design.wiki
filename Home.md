@@ -9,3 +9,5 @@ To get started, download or fork either of the starter packs below.
 [Java](https://github.com/jackducham/mm26-java/) 
 
 [Python](https://github.com/jackducham/mm26-python/)
+
+Please feel free to ask for help on the [Discord](https://discord.gg/q6kp4aG) if you need help.
