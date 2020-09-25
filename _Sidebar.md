@@ -21,8 +21,6 @@
 
 [Leveling Up](Leveling-Up)
 
-[Combat](Combat)
-
 [Monsters](Monsters)
 
 # Maps
