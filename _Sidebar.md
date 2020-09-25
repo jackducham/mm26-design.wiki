@@ -22,10 +22,3 @@
 [Leveling Up](Leveling-Up)
 
 [Monsters](Monsters)
-
-# Maps
-
-[Village](Village)
-
-[PvP World](PvP-World)
-
