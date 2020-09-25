@@ -7,4 +7,5 @@ MechMania 26 is a persistent, multiplayer RPG. Over the next 24 hours, your char
 To get started, download either of the starter packs below.
 
 [Java](https://github.com/jackducham/mm26-java/) 
+
 [Python](https://github.com/jackducham/mm26-python/)
