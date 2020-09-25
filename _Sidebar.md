@@ -1,7 +1,7 @@
 # Overview
 [Home](Home)
 
-## Character Mechanics
+### Character Mechanics
 
 [Your Character](Your-Character)
 
@@ -9,7 +9,7 @@
 
 [Death](Death)
 
-## Equipment
+### Equipment
 
 [Inventory](Inventory)
 
