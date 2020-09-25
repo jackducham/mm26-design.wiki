@@ -14,7 +14,7 @@ Shoes provide boosts to Speed (Percent and Flat), maximum Health (Percent and Fl
 
 ### Hats and Accessories
 These item types provide bonuses to maximum Health (Percent and Flat), Experience (Percent and Flat), Attack (Percent and Flat), Defense (Flat), and regeneration.
-Hats and Accessories also have a 50% chance to drop with powerful [Magic Effects](https://github.com/jackducham/mm26-design/wiki/Magic-Effects) (click the link to learn more)
+Hats and Accessories also have a 50% chance to drop with powerful [Magic Effects](Magic_Effects) (click the link to learn more)
 
 ## Weapons
 Weapons, like wearable items, provide stat bonuses to your character while equipped. Weapons are also how you deal damage and can apply a variety of negative status effects called on-hits to your enemies. They come in 4 varieties: Swords, Bows, Wands, and Staves
