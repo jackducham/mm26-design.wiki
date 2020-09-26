@@ -1,6 +1,8 @@
 # Overview
 [Home](Home)
 
+[How To Get Started](How-To-Get-Started)
+
 [Starter Pack Usage](Starter-Pack-Usage)
 
 [Memory Objects](Memory-Documentation)
