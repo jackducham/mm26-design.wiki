@@ -2,7 +2,7 @@
 
 **HP (Hit Points)**
 
-Your health. When it reaches 0 (or worse, a number less than zero), you die.
+Your health. When it reaches 0 (or worse, a number less than zero), you die. You can get 10% of your max HP back every turn you're on your spawn point.
 
 Default: 20
 
