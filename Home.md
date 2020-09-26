@@ -12,6 +12,6 @@ To get started, download or fork either of the starter packs below.
 
 NOTE: In order to use persistent memory, you need to use our memory objects which are documented [here](Memory-Documentation)
 
-NOTE2: Install npm and run `npm i -g mechmania
+NOTE2: Install npm and run `npm i -g mechmania`
 
 Please feel free to ask for help on the [Discord](https://discord.gg/q6kp4aG) if you need help.
