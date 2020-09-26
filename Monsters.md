@@ -64,7 +64,7 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 
 |        | Damage | Range  | Splash Range | On Hit Effects               |
 |--------|--------|--------|--------------|------------------------------|
-| Weapon | 25     | 1      | 0            | 3 DOT; Duration 3; -1 Speed  |
+| Weapon | 25     | 1      | 0            | 3 DOT; Duration 3; -1 SPD  |
 
 ## Cursed Skull - Level 10
 
@@ -94,7 +94,7 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 
 |        | Damage | Range  | Splash Range | On Hit Effects |
 |--------|--------|--------|--------------|----------------|
-| Weapon | 14     | 1      | 0            | Duration 3; -1 Speed           |
+| Weapon | 14     | 1      | 0            | Duration 3; -1 SPD           |
 
 ## Greater Legfish - Level 16
 
@@ -118,190 +118,190 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 
 ## Uniboar Pigasus - Level 24
 
-200 HP; Speed 2; 30 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 24    | 200  | 2   | 75  | 20  | 1          |
 
-75 Attack; 20 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 30     | 1      | 0            | None           |
 
 ## Spider Matron - Level 24
 
-50 HP; Speed 3; 30 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 24    | 50   | 3   | 75  | 13  | 1          |
 
-75 Attack; 13 Defense; Range 1; Splash 1
-
-Aggro Range: 1
-
-On-Hits: -2 Speed; Duration 1
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 30     | 1      | 1            | -2 SPD; Duration 1           |
 
 ## Tusk Worm - Level 26
 
-100 HP; Speed 4; 50 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 26    | 100   | 4   | 75  | 20  | 1          |
 
-75 Attack; 20 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: -25% Defense; Duration 1
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 50     | 1      | 0            | -25% DEF; Duration 1           |
 
 ## Dentabat - Level 27
 
-230 HP; Speed 4; 30 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 27    | 230   | 4   | 75  | 11  | 1          |
 
-75 Attack; 11 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: -10% Attack; Duration 1
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 30     | 1      | 0            | -10% ATK; Duration 1           |
 
 ## Lesser Cacosheep - Level 33
 
-50 HP; Speed 2; 0 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 33    | 50   | 2   | 75  | 30  | 1          |
 
-75 Attack; 30 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 20*     | 1     | 0            | NONE           |
 
 ## Soulcrab - Level 33
 
-50 HP; Speed 2; 0 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 33    | 50   | 2   | 75  | 10  | 1          |
 
-75 Attack; 10 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 0*     | 1      | 0            | NONE           |
 
 ## Percentipede - Level 37
 
-145 HP; Speed 3; 40 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 33    | 145  | 3   | 75  | 10  | 2          |
 
-75 Attack; 10 Defense; Range 1
-
-Aggro Range: 2
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 40     | 1      | 0            | NONE           |
 
 ## Lizard Grunt - Level 38
 
-50 HP; Speed 2; 38 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 38    | 50*  | 2   | 75  | 20  | 1          |
 
-75 Attack; 20 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: -4 Defense; Duration 3;
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 38     | 1      | 0            | -4 DEF; Duration 3;           |
 
 ## Cursed Skull - Level 40
 
-330 HP; Speed 3; 44 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 40    | 330  | 3   | 75  | 37  | 1          |
 
-75 Attack; 37 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 44     | 1      | 0            | NONE           |
 
 ## Shroomsnake - Level 41
 
-50 HP; Speed 1; 0 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 41    | 50*  | 1   | 75  | 20  | 1          |
 
-75 Attack; 20 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 0*     | 1      | 0            | NONE           |
 
 ## Armored Soulcrab - Level 43
 
-50 HP; Speed 2; 0 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 43    | 50*  | 2   | 75  | 30  | 1          |
 
-75 Attack; 30 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 0*     | 1      | 0            | NONE           |
 
 ## Bogo Sorcerer - Level 45
 
-450 HP; Speed 2; 100 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 45    | 450  | 2   | 75  | 25  | 2          |
 
-75 Attack; 25 Defense; Range 2; Splash 3
-
-Aggro Range: 2
-
-On-Hits: -10 Attack; -10 Defense; 5 Damage per Turn; -2 Speed;  Duration 3
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 100    | 2      | 3            | -10 ATK; -10 DEF; 5 DOT; -2 SPD;  Duration 3           |
 
 ## Lizard Knight - Level 48
 
-500 HP; Speed 2; 55 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 48    | 500  | 2   | 75  | 30  | 1          |
 
-75 Attack; 30 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: -4 Defense;  Duration 3;
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 55     | 1      | 0            | -4 DEF; Duration 3           |
 
 ## Greater Cacosheep - Level 55
 
-550 HP; Speed 2; 100 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 55    | 550  | 2   | 75  | 60  | 1          |
 
-75 Attack; 60 Defense; Range 2
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 100     | 2      | 0            | NONE           |
 
 ## Mimic - Level 55
 
-500 HP; Speed 1; 100 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 55    | 500  | 1   | 75  | 75  | 1          |
 
-75 Attack; 75 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 100     | 1      | 0            | NONE           |
 
 ## Rock Elemental - Level 60
 
-3000 HP; Speed 2; 100 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 60    | 3000  | 2   | 75  | 100  | 1          |
 
-75 Attack; 100 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: -10% Attack;  Duration 8;
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 100     | 1      | 0            | -10% ATK;  Duration 8;           |
 
 ## Super Bogo Sorcerer - Level 60
 
-190 HP; Speed 2; 120 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 60    | 190  | 2   | 75  | 14  | 2          |
 
-75 Attack; 14 Defense; Range 1; Splash 5
-
-Aggro Range: 2
-
-On-Hits: -5 Speed; Duration 1
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 120    | 1     | 5            | -5 SPD; Duration 1           |
 
 ## Lizard King - Level 70
 
-1400 HP; Speed 2; 100 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 70    | 1400  | 2   | 75  | 80  | 2          |
 
-75 Attack; 80 Defense; Range 1
-
-Aggro Range: 3
-
-On-Hits: -50% Defense; Duration 1
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 100    | 1     | 0            | -50% DEF; Duration 1           |
 
 ## Goose - Level 100
 
-7000 HP; Speed 7; 250 Damage
+|            | Level | HP   | SPD | ATK | DEF   | AggroRange |
+|------------|-------|------|-----|-----|-------|------------|
+| Base Stats | 100   | 7000  | 7   | 75  | 200  | 3          |
 
-75 Attack; 200 Defense; Range 2; Splash 2
-
-Aggro Range: 3
-
-On-Hits: -1 Speed; Duration 5
+|        | Damage | Range  | Splash Range | On Hit Effects                 |
+|--------|--------|--------|--------------|--------------------------------|
+| Weapon | 250    | 2      | 2            | -1 Speed; Duration 5           |
