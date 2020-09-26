@@ -8,113 +8,113 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 
 ## Slug Slime - Level 1
 
-10 HP; Speed 1; 1 Damage
+|            | Level | HP | SPD | ATK | DEF | AggroRange |
+|------------|-------|----|-----|-----|-----|------------|
+| Base Stats | 1     | 10 | 1   | 75  | 1   | 1          |
 
-75 Attack; 1 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 1      | 1      | 0            | None           |
 
 ## Lesser Legfish - Level 4
 
-45 HP; Speed 2; 10 Damage
+|            | Level | HP | SPD | ATK | DEF | AggroRange |
+|------------|-------|----|-----|-----|-----|------------|
+| Base Stats | 4     | 45 | 2   | 75  | 3   | 1          |
 
-75 Attack; 3 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 10     | 1      | 0            | None           |
 
 ## Spider Hatchling - Level 4
 
-50 HP; Speed 2; 0 Damage
+|            | Level | HP | SPD | ATK | DEF | AggroRange |
+|------------|-------|----|-----|-----|-----|------------|
+| Base Stats | 4     | 50 | 2   | 75  | 0   | 1          |
 
-75 Attack; 0 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 5*     | 1      | 0            | None           |
 
 ## Occubat - Level 5
 
-50 HP; Speed 2; 14 Damage
+|            | Level | HP | SPD | ATK | DEF | AggroRange |
+|------------|-------|----|-----|-----|-----|------------|
+| Base Stats | 5     | 50 | 2   | 75  | 5   | 1          |
 
-75 Attack; 5 Defense; Range 2
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 14     | 2      | 0            | None           |
 
 ## Legfish - Level 8
 
-90 HP; Speed 2; 10 Damage
+|            | Level | HP | SPD | ATK | DEF | AggroRange |
+|------------|-------|----|-----|-----|-----|------------|
+| Base Stats | 8     | 90 | 2   | 75  | 7   | 1          |
 
-75 Attack; 7 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 10     | 1      | 0            | None           |
 
 ## Zombie - Level 8
 
-80 HP; Speed 1; 25 Damage
+|            | Level | HP | SPD | ATK | DEF | AggroRange |
+|------------|-------|----|-----|-----|-----|------------|
+| Base Stats | 8     | 80 | 1   | 75  | 4   | 1          |
 
-75 Attack; 4 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: -1 Speed; 3 Damage per Turn; Duration 3
+|        | Damage | Range  | Splash Range | On Hit Effects               |
+|--------|--------|--------|--------------|------------------------------|
+| Weapon | 25     | 1      | 0            | 3 DOT; Duration 3; -1 Speed  |
 
 ## Cursed Skull - Level 10
 
-100 HP; Speed 1; 30 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 10    | 100  | 1   | 75  | 4   | 5          |
 
-75 Attack; 4 Defense; Range 1
-
-Aggro Range: 5
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 30     | 1      | 0            | None           |
 
 ## Confused Skull - Level 13
 
-130 HP; Speed 3; 20 Damage
+|            | Level | HP | SPD | ATK | DEF | AggroRange |
+|------------|-------|----|-----|-----|-----|------------|
+| Base Stats | 13    | 130 | 3   | 75  | 5   | 1          |
 
-75 Attack; 5 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: -5% Max HP; Duration 10
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 20     | 1      | 0            | Duration 10; -5% Max HP           |
 
 ## Uniboar - Level 15
 
-50 HP; Speed 2; 14 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 15    | 50   | 2   | 75  | 8   | 1          |
 
-75 Attack; 8 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: -1 Speed; Duration 3
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 14     | 1      | 0            | Duration 3; -1 Speed           |
 
 ## Greater Legfish - Level 16
 
-200 HP; Speed 1; 25 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 16    | 200  | 1   | 75  | 20  | 1          |
 
-75 Attack; 20 Defense; Range 1
-
-Aggro Range: 1
-
-On-Hits: NONE
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 25     | 1      | 0            | None           |
 
 ## Cursed Skull - Level 19
 
-190 HP; Speed 2; 10 Damage
+|            | Level | HP   | SPD | ATK | DEF | AggroRange |
+|------------|-------|------|-----|-----|-----|------------|
+| Base Stats | 19    | 190  | 2   | 75  | 6   | 1          |
 
-75 Attack; 6 Defense; Range 1; Splash 3
-
-Aggro Range: 1
-
-On-Hits: -9% Max HP; Duration 10
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 10     | 1      | 3            | Duration 10; -9% Max HP           |
 
 ## Uniboar Pigasus - Level 24
 
