@@ -3,6 +3,8 @@
 
 [Starter Pack Usage](Starter-Pack-Usage)
 
+[Memory Objects](Memory-Documentation)
+
 ### Character Mechanics
 
 [Your Character](Your-Character)
