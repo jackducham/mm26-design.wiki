@@ -16,6 +16,16 @@ Aggro Range: 1
 
 On-Hits: NONE
 
+## Lesser Legfish - Level 4
+
+45 HP; Speed 2; 10 Damage
+
+75 Attack; 3 Defense; Range 1
+
+Aggro Range: 1
+
+On-Hits: NONE
+
 ## Spider Hatchling - Level 4
 
 50 HP; Speed 2; 0 Damage
@@ -25,6 +35,36 @@ On-Hits: NONE
 Aggro Range: 1
 
 On-Hits: NONE
+
+## Occubat - Level 5
+
+50 HP; Speed 2; 14 Damage
+
+75 Attack; 5 Defense; Range 2
+
+Aggro Range: 1
+
+On-Hits: NONE
+
+## Legfish - Level 8
+
+90 HP; Speed 2; 10 Damage
+
+75 Attack; 7 Defense; Range 1
+
+Aggro Range: 1
+
+On-Hits: NONE
+
+## Zombie - Level 8
+
+80 HP; Speed 1; 25 Damage
+
+75 Attack; 4 Defense; Range 1
+
+Aggro Range: 1
+
+On-Hits: -1 Speed; 3 Damage per Turn; Duration 3
 
 ## Cursed Skull - Level 10
 
@@ -46,6 +86,26 @@ Aggro Range: 1
 
 On-Hits: -5% Max HP; Duration 10
 
+## Uniboar - Level 15
+
+50 HP; Speed 2; 14 Damage
+
+75 Attack; 8 Defense; Range 1
+
+Aggro Range: 1
+
+On-Hits: -1 Speed; Duration 3
+
+## Greater Legfish - Level 16
+
+200 HP; Speed 1; 25 Damage
+
+75 Attack; 20 Defense; Range 1
+
+Aggro Range: 1
+
+On-Hits: NONE
+
 ## Cursed Skull - Level 19
 
 190 HP; Speed 2; 10 Damage
@@ -55,6 +115,16 @@ On-Hits: -5% Max HP; Duration 10
 Aggro Range: 1
 
 On-Hits: -9% Max HP; Duration 10
+
+## Uniboar Pigasus - Level 24
+
+200 HP; Speed 2; 30 Damage
+
+75 Attack; 20 Defense; Range 1
+
+Aggro Range: 1
+
+On-Hits: NONE
 
 ## Spider Matron - Level 24
 
@@ -76,6 +146,16 @@ Aggro Range: 1
 
 On-Hits: -25% Defense; Duration 1
 
+## Dentabat - Level 27
+
+230 HP; Speed 4; 30 Damage
+
+75 Attack; 11 Defense; Range 1
+
+Aggro Range: 1
+
+On-Hits: -10% Attack; Duration 1
+
 ## Lesser Cacosheep - Level 33
 
 50 HP; Speed 2; 0 Damage
@@ -93,6 +173,16 @@ On-Hits: NONE
 75 Attack; 10 Defense; Range 1
 
 Aggro Range: 1
+
+On-Hits: NONE
+
+## Percentipede - Level 37
+
+145 HP; Speed 3; 40 Damage
+
+75 Attack; 10 Defense; Range 1
+
+Aggro Range: 2
 
 On-Hits: NONE
 
@@ -136,6 +226,16 @@ Aggro Range: 1
 
 On-Hits: NONE
 
+## Bogo Sorcerer - Level 45
+
+450 HP; Speed 2; 100 Damage
+
+75 Attack; 25 Defense; Range 2; Splash 3
+
+Aggro Range: 2
+
+On-Hits: -10 Attack; -10 Defense; 5 Damage per Turn; -2 Speed;  Duration 3
+
 ## Lizard Knight - Level 48
 
 500 HP; Speed 2; 55 Damage
@@ -175,3 +275,33 @@ On-Hits: NONE
 Aggro Range: 1
 
 On-Hits: -10% Attack;  Duration 8;
+
+## Super Bogo Sorcerer - Level 60
+
+190 HP; Speed 2; 120 Damage
+
+75 Attack; 14 Defense; Range 1; Splash 5
+
+Aggro Range: 2
+
+On-Hits: -5 Speed; Duration 1
+
+## Lizard King - Level 70
+
+1400 HP; Speed 2; 100 Damage
+
+75 Attack; 80 Defense; Range 1
+
+Aggro Range: 3
+
+On-Hits: -50% Defense; Duration 1
+
+## Goose - Level 100
+
+7000 HP; Speed 7; 250 Damage
+
+75 Attack; 200 Defense; Range 2; Splash 2
+
+Aggro Range: 3
+
+On-Hits: -1 Speed; Duration 5
