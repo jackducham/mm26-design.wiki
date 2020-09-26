@@ -41,7 +41,7 @@ Possible Effects: Slow (Percent and Flat), Defense Reduction (Percent and Flat),
 ### Staves
 (Dropping at level 30 and higher) The only weapon class with splash damage, staves are a great option when fighting multiple enemies at once. Staves have the lowest damage of any weapon class of a given level, but they offer the most utility in the form of splash damage, huge range, a large variety of potential on-hits, and up to 6 on-hits on any given stave.
 
-Possible Effects: Slow (Percent and Flat), Armor Reduction (Percent and Flat), Attack Reduction (Percent and Flat), Experience-Gain Reduction (Percent), Damage per Turn.
+Possible Effects: Slow (Percent and Flat), Armor Reduction (Percent and Flat), Defense Reduction (Percent and Flat), Experience-Gain Reduction (Percent), Damage per Turn.
 
 
 ## Consumables
