@@ -24,6 +24,6 @@ Default: 0
 
 **SPD (Speed)**
 
-Speed determines how far you can move. Each point of speed allows you to move one additional space with you take the **Move** action. You have 3 speed baseline.
+Speed determines how far you can move. Each point of speed allows you to move one additional space with you take the **Move** action.
 
 Default: 5
