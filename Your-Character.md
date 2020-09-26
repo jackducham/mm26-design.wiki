@@ -4,7 +4,7 @@
 
 Your health. When it reaches 0 (or worse, a number less than zero), you die. You can get 10% of your max HP back every turn you're on your spawn point.
 
-Default: 20
+Default: 80
 
 **ATK (Attack)**
 
@@ -26,4 +26,4 @@ Default: 0
 
 Speed determines how far you can move. Each point of speed allows you to move one additional space with you take the **Move** action.
 
-Default: 5
+Default: 1
