@@ -1,6 +1,8 @@
 # Overview
 [Home](Home)
 
+[Starter Pack Usage](Starter-Pack-Usage)
+
 ### Character Mechanics
 
 [Your Character](Your-Character)
