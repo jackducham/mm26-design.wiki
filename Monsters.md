@@ -24,7 +24,7 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 
 |        | Damage | Range  | Splash Range | On Hit Effects |
 |--------|--------|--------|--------------|----------------|
-| Weapon | 10     | 1      | 0            | None           |
+| Weapon | 8     | 1      | 0            | None           |
 
 ## Spider Hatchling - Level 4
 
@@ -90,7 +90,7 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 
 |            | Level | HP   | SPD | ATK | DEF | AggroRange |
 |------------|-------|------|-----|-----|-----|------------|
-| Base Stats | 15    | 50   | 2   | 75  | 8   | 1          |
+| Base Stats | 15    | 110   | 2   | 75  | 8   | 1          |
 
 |        | Damage | Range  | Splash Range | On Hit Effects |
 |--------|--------|--------|--------------|----------------|
@@ -130,7 +130,7 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 
 |            | Level | HP   | SPD | ATK | DEF | AggroRange |
 |------------|-------|------|-----|-----|-----|------------|
-| Base Stats | 24    | 50   | 3   | 75  | 13  | 1          |
+| Base Stats | 24    | 240   | 3   | 75  | 13  | 1          |
 
 |        | Damage | Range  | Splash Range | On Hit Effects |
 |--------|--------|--------|--------------|----------------|
@@ -160,7 +160,7 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 
 |            | Level | HP   | SPD | ATK | DEF | AggroRange |
 |------------|-------|------|-----|-----|-----|------------|
-| Base Stats | 33    | 50   | 2   | 75  | 30  | 1          |
+| Base Stats | 33    | 350   | 2   | 75  | 30  | 1          |
 
 |        | Damage | Range  | Splash Range | On Hit Effects |
 |--------|--------|--------|--------------|----------------|
@@ -170,11 +170,11 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 
 |            | Level | HP   | SPD | ATK | DEF | AggroRange |
 |------------|-------|------|-----|-----|-----|------------|
-| Base Stats | 33    | 50   | 2   | 75  | 10  | 1          |
+| Base Stats | 33    | 290   | 2   | 75  | 10  | 1          |
 
 |        | Damage | Range  | Splash Range | On Hit Effects |
 |--------|--------|--------|--------------|----------------|
-| Weapon | 0*     | 1      | 0            | NONE           |
+| Weapon | 15*     | 1      | 0            | NONE           |
 
 ## Percentipede - Level 37
 
@@ -190,7 +190,7 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 
 |            | Level | HP   | SPD | ATK | DEF | AggroRange |
 |------------|-------|------|-----|-----|-----|------------|
-| Base Stats | 38    | 50*  | 2   | 75  | 20  | 1          |
+| Base Stats | 38    | 405  | 2   | 75  | 20  | 1          |
 
 |        | Damage | Range  | Splash Range | On Hit Effects |
 |--------|--------|--------|--------------|----------------|
@@ -210,21 +210,21 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 
 |            | Level | HP   | SPD | ATK | DEF | AggroRange |
 |------------|-------|------|-----|-----|-----|------------|
-| Base Stats | 41    | 50*  | 1   | 75  | 20  | 1          |
+| Base Stats | 41    | 420  | 1   | 75  | 20  | 1          |
 
 |        | Damage | Range  | Splash Range | On Hit Effects |
 |--------|--------|--------|--------------|----------------|
-| Weapon | 0*     | 1      | 0            | NONE           |
+| Weapon | 37     | 1      | 0            | NONE           |
 
 ## Armored Soulcrab - Level 43
 
 |            | Level | HP   | SPD | ATK | DEF | AggroRange |
 |------------|-------|------|-----|-----|-----|------------|
-| Base Stats | 43    | 50*  | 2   | 75  | 30  | 1          |
+| Base Stats | 43    | 400  | 2   | 75  | 30  | 1          |
 
 |        | Damage | Range  | Splash Range | On Hit Effects |
 |--------|--------|--------|--------------|----------------|
-| Weapon | 0*     | 1      | 0            | NONE           |
+| Weapon | 29*     | 1      | 0            | NONE           |
 
 ## Bogo Sorcerer - Level 45
 
