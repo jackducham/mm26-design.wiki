@@ -66,6 +66,17 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 |--------|--------|--------|--------------|------------------------------|
 | Weapon | 25     | 1      | 0            | 3 DOT; Duration 3; -1 SPD  |
 
+
+## Sociable Slime - Level 10
+
+|            | Level | HP | SPD | ATK | DEF | AggroRange |
+|------------|-------|----|-----|-----|-----|------------|
+| Base Stats | 10     | 100 | 1   | 75  | 4   | 7          |
+
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 30      | 1      | 0            | None           |
+
 ## Cursed Skull - Level 10
 
 |            | Level | HP   | SPD | ATK | DEF | AggroRange |
@@ -205,6 +216,16 @@ Monsters also have an aggroRange! If you ever come within a Monster's aggroRange
 |        | Damage | Range  | Splash Range | On Hit Effects |
 |--------|--------|--------|--------------|----------------|
 | Weapon | 44     | 1      | 0            | NONE           |
+
+## Spooky Slime - Level 40
+
+|            | Level | HP | SPD | ATK | DEF | AggroRange |
+|------------|-------|----|-----|-----|-----|------------|
+| Base Stats | 40     | 330 | 3   | 75  | 37   | 1          |
+
+|        | Damage | Range  | Splash Range | On Hit Effects |
+|--------|--------|--------|--------------|----------------|
+| Weapon | 44     | 1      | 0            | None           |
 
 ## Shroomsnake - Level 41
 
